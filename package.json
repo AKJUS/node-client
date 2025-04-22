@@ -26,7 +26,7 @@
     "cheerio": "0.13.0",
     "codesign": "0.0.9",
     "colors": "0.6.2",
-    "deep-equal": "0.2.1",
+    "deep-equal": "2.2.3",
     "framed-msgpack-rpc": "1.1.4",
     "gpg-wrapper": ">=1.0.5",
     "iced-data-structures": "0.0.5",
