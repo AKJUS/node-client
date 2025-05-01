@@ -55,7 +55,7 @@
     "socks5-https-client": "^0.2.2",
     "spotty": "^1.0.0",
     "tablify": "0.1.5",
-    "timeago": "0.1.0",
+    "timeago": "1.6.7",
     "triplesec": ">=3.0.16"
   },
   "devDependencies": {
