@@ -59,7 +59,7 @@
     "triplesec": ">=3.0.16"
   },
   "devDependencies": {
-    "iced-coffee-script": "~1.7.1-c",
+    "iced-coffee-script": "~108.0.14",
     "iced-expect": "0.0.3",
     "iced-test": ">=0.0.16",
     "optimist": "0.6.1"
